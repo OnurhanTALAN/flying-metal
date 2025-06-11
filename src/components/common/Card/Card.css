@@ -1,0 +1,118 @@
+.card {
+  width: 100%;
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  padding: 3rem 0;
+  margin: 2rem 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  width: 100%;
+  
+}
+
+.card-content {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  
+}
+
+.card--left .card-content {
+  margin-left: 0;
+  margin-right: auto;
+  text-align: left;
+}
+
+.card--right .card-content {
+  margin-left: auto;
+  margin-right: 0;
+  text-align: right;
+}
+
+.card-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.card-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 0;
+  opacity: 0.95;
+}
+
+/* Hover effects */
+.card:hover .card-content {
+  transform: translateY(-3px);
+}
+
+/* Animation when cards come into view */
+.card-content {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .card {
+    padding: 2rem 0;
+    min-height: 280px;
+  }
+  
+  .card-container {
+    padding: 0 1rem;
+    max-width: 100%;
+  }
+  
+  .card-content {
+    max-width: 100%;
+  }
+  
+  .card-title {
+    font-size: 1.8rem;
+  }
+  
+  .card-text {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 1.5rem 0;
+  }
+  
+  .card-title {
+    font-size: 1.6rem;
+  }
+  
+  .card-text {
+    font-size: 0.95rem;
+  }
+}
+
+@keyframes appear {
+    from {
+      opacity: 0;
+      clip-path: inset(100% 100% 0 0);
+    }
+    to {
+      opacity: 1;
+      clip-path: inset(0 0 0 0);
+    }
+}

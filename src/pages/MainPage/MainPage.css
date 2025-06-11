@@ -1,0 +1,257 @@
+.cards-section {
+  position: relative;
+  z-index: 2;
+  margin-top: 40vh; /* Reduced from 100vh to start cards earlier */
+  padding: 4rem 0;
+}
+
+.cards-section .card {
+  background: transparent;
+  border-radius: 24px;
+  margin: 4rem 0;
+  max-width: 600px;
+  width: 45%;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Position cards to left or right */
+.cards-section .card--left {
+  margin-left: 5%;
+  margin-right: auto;
+}
+
+.cards-section .card--right {
+  margin-left: auto;
+  margin-right: 5%;
+}
+
+/* Aviation-inspired accent line */
+.cards-section .card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    #3498db 20%,
+    #2980b9 50%,
+    #3498db 80%,
+    transparent 100%
+  );
+  opacity: 0.8;
+}
+
+/* Remove the geometric pattern overlay */
+.cards-section .card::after {
+  display: none;
+}
+
+.cards-section .card:nth-child(even) {
+  background: transparent;
+}
+
+.cards-section .card-container {
+  padding: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.cards-section .card-content {
+  padding: 3rem 4rem;
+  position: relative;
+}
+
+.cards-section .card--left .card-content {
+  text-align: left;
+}
+
+.cards-section .card--right .card-content {
+  text-align: right;
+}
+
+/* Modern typography */
+.cards-section .card-title {
+  color: #ffffff;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.8);
+  font-weight: 700;
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  position: relative;
+}
+
+/* Subtle underline accent */
+.cards-section .card-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #3498db, #2980b9);
+  border-radius: 2px;
+  opacity: 0.8;
+}
+
+.cards-section .card--left .card-title::after {
+  left: 0;
+}
+
+.cards-section .card--right .card-title::after {
+  right: 0;
+}
+
+.cards-section .card-text {
+  color: #e8f4f8;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.7;
+  opacity: 0.95;
+  margin: 0;
+}
+
+/* Enhanced hover effects */
+.cards-section .card:hover {
+  transform: translateY(-8px);
+}
+
+.cards-section .card:hover .card-title {
+  transform: translateY(-2px);
+  text-shadow: 0 6px 16px rgba(0, 0, 0, 0.9);
+}
+
+.cards-section .card:hover .card-text {
+  transform: translateY(-1px);
+  opacity: 1;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.9);
+}
+
+/* Scroll-triggered entrance animation */
+.cards-section .card {
+  opacity: 0;
+  transform: translateY(60px);
+  animation: slideInUp 0.8s ease-out forwards;
+}
+
+.cards-section .card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.cards-section .card:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.cards-section .card:nth-child(4) {
+  animation-delay: 0.6s;
+}
+
+@keyframes slideInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .cards-section .card {
+    width: 50%;
+    max-width: 500px;
+  }
+  
+  .cards-section .card--left {
+    margin-left: 3%;
+  }
+
+  .cards-section .card--right {
+    margin-right: 3%;
+  }
+  
+  .cards-section .card-content {
+    padding: 2.5rem 3rem;
+  }
+  
+  .cards-section .card-title {
+    font-size: 2.4rem;
+  }
+  
+  .cards-section .card-text {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cards-section {
+    margin-top: 40vh; /* Updated to match desktop value */
+    padding: 2rem 0;
+  }
+  
+  .cards-section .card {
+    margin: 2rem auto;
+    border-radius: 20px;
+    width: 85%;
+    max-width: none;
+  }
+
+  .cards-section .card--left,
+  .cards-section .card--right {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .cards-section .card-container {
+    padding: 0;
+  }
+  
+  .cards-section .card-content {
+    padding: 2rem;
+    text-align: center !important;
+  }
+  
+  .cards-section .card--left .card-content,
+  .cards-section .card--right .card-content {
+    text-align: center !important;
+  }
+  
+  .cards-section .card-title {
+    font-size: 2rem;
+  }
+  
+  .cards-section .card-title::after {
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%);
+  }
+  
+  .cards-section .card-text {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .cards-section .card {
+    margin: 1.5rem auto;
+    border-radius: 16px;
+    width: 95%;
+  }
+  
+  .cards-section .card-content {
+    padding: 1.5rem;
+  }
+  
+  .cards-section .card-title {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .cards-section .card-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+} 
