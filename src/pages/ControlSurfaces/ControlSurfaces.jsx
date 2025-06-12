@@ -1,8 +1,9 @@
 import React from 'react';
-import Header from '../components/common/Header/Header';
-import { controlSurfaces } from '../utils/controlSurfaces';
-import planeSideImage from '../assets/images/plane-side.png';
+import Header from '../../components/common/Header/Header';
+import { controlSurfaces } from '../../utils/controlSurfaces';
+import planeSideImage from '../../assets/images/plane-side.png';
 import './ControlSurfaces.css';
+import { Link } from 'react-router-dom';
 
 const ControlSurfaces = () => {
   return (
@@ -27,9 +28,9 @@ const ControlSurfaces = () => {
           <h2>Control Surfaces</h2>
           <div className="surfaces-grid">
             {controlSurfaces.map((surface, index) => (
-              <div key={index} className="surface-card">
-                <h3>{surface}</h3>
-              </div>
+              <Link to={`/surface-info/${surface.title}`} key={index} className="surface-card">
+                <h3>{surface.title}</h3>
+              </Link>
             ))}
           </div>
         </div>

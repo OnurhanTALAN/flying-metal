@@ -4,13 +4,17 @@ import './App.css';
 
 // Import pages
 import MainPage from './pages/MainPage/MainPage';
-import ControlSurfaces from './pages/ControlSurfaces';
+import ControlSurfaces from './pages/ControlSurfaces/ControlSurfaces';
 import AircraftInfo from './pages/AircraftInfo';
 import About from './pages/About';
 import References from './pages/References';
+import SurfaceInfoWrapper from './pages/SurfaceInfoWrapper/SurfaceInfoWrapper';
+import PopupCem from './components/common/PopupCem/PopupCem';
 
 function App() {
   return (
+    <>
+    {/* <PopupCem /> */}
     <Router>
       <Routes>
         <Route path="/" element={<MainPage />} />
@@ -18,8 +22,13 @@ function App() {
         <Route path="/aircraft-info" element={<AircraftInfo />} />
         <Route path="/about" element={<About />} />
         <Route path="/references" element={<References />} />
+        <Route 
+          path="/surface-info/:surface"
+          element={<SurfaceInfoWrapper />}
+        />
       </Routes>
     </Router>
+    </>
   );
 }
 
