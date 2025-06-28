@@ -18,7 +18,7 @@ const ImageSequenceBackground = ({ children }) => {
     
     for (let i = 1; i <= numberOfImages; i++) {
       const img = new Image();
-      img.src = new URL(`../../../assets/images/plane-animation-images/main-page-plane-${i}.webp`, import.meta.url).href;
+      img.src = `/assets/images/plane-animation-images/main-page-plane-${i}.webp`;
       loadedImages.push(img);
     }
 
