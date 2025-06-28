@@ -1,9 +1,4 @@
 /* Aircraft Info Page Styles */
-.page-container {
-  display: flex;
-  flex-direction: column;
-}
-
 .aircraft-info-page {
   flex: 1;
   background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
@@ -24,57 +19,6 @@
     radial-gradient(circle at 80% 20%, rgba(52, 73, 94, 0.4) 0%, transparent 50%),
     radial-gradient(circle at 40% 40%, rgba(41, 128, 185, 0.3) 0%, transparent 50%);
   pointer-events: none;
-}
-
-/* Aircraft Hero Section */
-.aircraft-hero {
-  position: relative;
-  z-index: 2;
-  max-width: 95%;
-  margin: 0 auto;
-  padding: 1rem 2rem;
-  text-align: center;
-}
-
-.aircraft-hero-content {
-  padding: 4rem 3rem;
-  position: relative;
-}
-
-.aircraft-title {
-  font-size: 3.8rem;
-  font-weight: 800;
-  color: #2c3e50;
-  margin-bottom: 0.5rem;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  position: relative;
-  z-index: 1;
-}
-
-.aircraft-subtitle {
-  font-size: 1.4rem;
-  font-weight: 600;
-  color: #667eea;
-  margin-bottom: 1.5rem;
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  position: relative;
-  z-index: 1;
-}
-
-.aircraft-description {
-  font-size: 1.15rem;
-  line-height: 1.8;
-  color: #5a6c7d;
-  max-width: 750px;
-  margin: 0 auto;
-  text-align: center;
-  position: relative;
-  z-index: 1;
-  font-weight: 400;
 }
 
 /* Content Sections Container */
@@ -126,142 +70,6 @@
   border-radius: 2px;
 }
 
-.section-description {
-  font-size: 1.1rem;
-  line-height: 1.8;
-  color: #5a6c7d;
-  text-align: center;
-  margin-bottom: 2rem;
-  max-width: 800px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* Info Grid Layout */
-.info-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1.5rem;
-  flex: 1;
-  align-content: stretch;
-}
-
-.info-card {
-  background: rgba(255, 255, 255, 0.98);
-  border-radius: 16px;
-  padding: 1.75rem;
-  text-align: center;
-  box-shadow: 
-    0 12px 35px rgba(0, 0, 0, 0.15),
-    0 4px 15px rgba(0, 0, 0, 0.08),
-    inset 0 1px 0 rgba(255, 255, 255, 0.6);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  backdrop-filter: blur(15px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  position: relative;
-}
-
-.info-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 
-    0 20px 50px rgba(0, 0, 0, 0.2),
-    0 8px 25px rgba(0, 0, 0, 0.12),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8);
-}
-
-.info-card h3 {
-  font-size: 1.3rem;
-  font-weight: 600;
-  color: #2c3e50;
-  margin-bottom: 1rem;
-}
-
-.info-card p {
-  font-size: 1rem;
-  color: #5a6c7d;
-  line-height: 1.6;
-  margin: 0;
-}
-
-/* Structure Information */
-.structure-info {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1.25rem;
-  margin-top: 1.5rem;
-  flex: 1;
-  align-content: stretch;
-}
-
-
-
-/* Control Surfaces Content Wrapper */
-.control-surfaces-content {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-/* Control Surfaces Grid */
-.control-surfaces-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.25rem;
-  margin-top: 1.5rem;
-  flex: 1;
-  align-content: stretch;
-}
-
-.control-surface-card {
-  background: rgba(255, 255, 255, 0.98);
-  border-radius: 12px;
-  padding: 1.25rem;
-  text-align: center;
-  box-shadow: 
-    0 10px 30px rgba(0, 0, 0, 0.15),
-    0 3px 12px rgba(0, 0, 0, 0.08),
-    inset 0 1px 0 rgba(255, 255, 255, 0.6);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  text-decoration: none;
-  color: inherit;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  cursor: pointer;
-  backdrop-filter: blur(15px);
-  position: relative;
-}
-
-.control-surface-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 
-    0 18px 45px rgba(0, 0, 0, 0.2),
-    0 6px 20px rgba(0, 0, 0, 0.12),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8);
-  text-decoration: none;
-  color: inherit;
-}
-
-.control-surface-card h4 {
-  font-size: 1.2rem;
-  font-weight: 600;
-  color: #667eea;
-  margin-bottom: 0.8rem;
-}
-
-.control-surface-card p {
-  font-size: 1rem;
-  color: #5a6c7d;
-  line-height: 1.6;
-  margin: 0;
-}
-
 /* Performance Table */
 .performance-table {
   background: rgba(255, 255, 255, 0.98);
@@ -307,117 +115,32 @@
   background: rgba(255, 255, 255, 0.9);
 }
 
-/* Additional Information Section */
-.additional-info-section {
+/* Additional Information Wrapper */
+.additional-info-wrapper {
   max-width: 95%;
-  margin: 0 auto 3rem;
-  padding: 2rem 4rem;
-}
-
-/* Additional Information Grid */
-.additional-info-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1.5rem;
-}
-
-.info-section {
-  background: rgba(255, 255, 255, 0.98);
-  border-radius: 16px;
-  padding: 2rem;
-  box-shadow: 
-    0 10px 30px rgba(0, 0, 0, 0.15),
-    0 3px 12px rgba(0, 0, 0, 0.08),
-    inset 0 1px 0 rgba(255, 255, 255, 0.6);
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  backdrop-filter: blur(15px);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.info-section:hover {
-  transform: translateY(-6px);
-  box-shadow: 
-    0 18px 45px rgba(0, 0, 0, 0.2),
-    0 6px 20px rgba(0, 0, 0, 0.12),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8);
-}
-
-.info-section h3 {
-  font-size: 1.4rem;
-  font-weight: 600;
-  color: #2c3e50;
-  margin-bottom: 1rem;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.info-section p {
-  font-size: 1rem;
-  line-height: 1.7;
-  color: #5a6c7d;
-  margin: 0;
-  text-align: justify;
+  margin: 2rem auto 3rem;
+  padding: 0 2rem;
 }
 
 /* Responsive Design */
 @media (max-width: 768px) {
-  .aircraft-hero {
-    padding: 1rem 1rem;
-  }
-  
-  .aircraft-hero-content {
-    padding: 3.5rem 2rem;
-  }
-  
-  .aircraft-title {
-    font-size: 3rem;
-  }
-  
-  .aircraft-subtitle {
-    font-size: 1.2rem;
-    letter-spacing: 2px;
-  }
-  
-  .aircraft-description {
-    font-size: 1.05rem;
-  }
-  
   .content-sections-grid {
     grid-template-columns: 1fr;
     gap: 1.5rem;
     padding: 0 2rem 4rem;
   }
-  
+
   .content-section {
     padding: 2rem 1.5rem;
   }
-  
-  .additional-info-section {
-    padding: 2rem 3rem;
-  }
-  
+
   .content-section h2 {
     font-size: 2rem;
   }
   
-  .info-grid {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-  
-  .structure-info {
-    grid-template-columns: 1fr;
-  }
-  
-  .control-surfaces-grid {
-    grid-template-columns: 1fr;
-  }
-  
-  .additional-info-grid {
-    grid-template-columns: 1fr;
+  .additional-info-wrapper {
+    padding: 0 1rem;
+    margin: 2rem auto 3rem;
   }
   
   .performance-row {
@@ -430,45 +153,22 @@
 }
 
 @media (max-width: 480px) {
-  .aircraft-hero-content {
-    padding: 3rem 1.5rem;
-  }
-  
-  .aircraft-title {
-    font-size: 2.5rem;
-  }
-  
-  .aircraft-subtitle {
-    font-size: 1rem;
-    letter-spacing: 1.5px;
-  }
-  
-  .aircraft-description {
-    font-size: 1rem;
-  }
-  
   .content-sections-grid {
     padding: 0 1.5rem 3rem;
     gap: 1rem;
   }
-  
+
   .content-section {
     padding: 1.5rem 1rem;
   }
-  
-  .additional-info-section {
-    padding: 1.5rem 1.5rem;
-  }
-  
+
   .content-section h2 {
     font-size: 1.8rem;
   }
   
-  .info-card,
-  .structure-item,
-  .control-surface-card,
-  .info-section {
-    padding: 1.5rem;
+  .additional-info-wrapper {
+    padding: 0 0.5rem;
+    margin: 1.5rem auto 2rem;
   }
   
   .parameter,

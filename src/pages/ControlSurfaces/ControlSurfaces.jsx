@@ -12,8 +12,8 @@ const ControlSurfaces = () => {
       <div className="control-surfaces-page">
         <div className="landing-section">
           <div className="landing-content">
-            <h1>Aircraft Control Surfaces</h1>
-            <p>Explore the essential control surfaces that enable precise aircraft maneuvering and flight control.</p>
+            <h1>{controlSurfaces.title}</h1>
+            <p>{controlSurfaces.description}</p>
           </div>
           <div className="plane-image-container">
             <img 
@@ -25,9 +25,8 @@ const ControlSurfaces = () => {
         </div>
         
         <div className="control-surfaces-list">
-          <h2>Control Surfaces</h2>
           <div className="surfaces-grid">
-            {controlSurfaces.map((surface, index) => (
+            {controlSurfaces.cards.map((surface, index) => (
               <Link to={`/surface-info/${surface.link}`} key={index} className="surface-card">
                 <h3>{surface.title}</h3>
               </Link>

@@ -1,0 +1,49 @@
+.mainInfo {
+    position: relative;
+    z-index: 2;
+    max-width: 95%;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    text-align: center;
+  }
+  
+  .mainInfoContent {
+    padding: 4rem 3rem;
+    position: relative;
+  }
+  
+  .mainInfoTitle {
+    font-size: 3.8rem;
+    font-weight: 800;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .mainInfoSubtitle {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #667eea;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .mainInfoDescription {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #5a6c7d;
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    font-weight: 400;
+  }

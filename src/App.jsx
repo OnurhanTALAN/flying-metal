@@ -6,8 +6,8 @@ import './App.css';
 import MainPage from './pages/MainPage/MainPage';
 import ControlSurfaces from './pages/ControlSurfaces/ControlSurfaces';
 import AircraftInfo from './pages/AircraftInfo/AircraftInfo';
-import About from './pages/About';
-import References from './pages/References';
+import About from './pages/About/About';
+import References from './pages/References/References';
 import SurfaceInfoWrapper from './pages/SurfaceInfoWrapper/SurfaceInfoWrapper';
 import PopupCem from './components/common/PopupCem/PopupCem';
 
