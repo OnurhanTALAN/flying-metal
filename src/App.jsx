@@ -5,7 +5,7 @@ import './App.css';
 // Import pages
 import MainPage from './pages/MainPage/MainPage';
 import ControlSurfaces from './pages/ControlSurfaces/ControlSurfaces';
-import AircraftInfo from './pages/AircraftInfo';
+import AircraftInfo from './pages/AircraftInfo/AircraftInfo';
 import About from './pages/About';
 import References from './pages/References';
 import SurfaceInfoWrapper from './pages/SurfaceInfoWrapper/SurfaceInfoWrapper';

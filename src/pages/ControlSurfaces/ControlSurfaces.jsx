@@ -28,7 +28,7 @@ const ControlSurfaces = () => {
           <h2>Control Surfaces</h2>
           <div className="surfaces-grid">
             {controlSurfaces.map((surface, index) => (
-              <Link to={`/surface-info/${surface.title}`} key={index} className="surface-card">
+              <Link to={`/surface-info/${surface.link}`} key={index} className="surface-card">
                 <h3>{surface.title}</h3>
               </Link>
             ))}

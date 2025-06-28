@@ -4,7 +4,7 @@ import { controlSurfaces } from "../../utils/controlSurfaces";
 
 const SurfaceInfoWrapper = () => {
     const {surface} = useParams();
-    const surfaceInfo = controlSurfaces.find(s => s.title === surface);
+    const surfaceInfo = controlSurfaces.find(s => s.link === surface);
 
     return (
         <SurfaceInfo surface={surfaceInfo} />
